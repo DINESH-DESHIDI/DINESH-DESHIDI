@@ -1,6 +1,7 @@
+
 # DINESH DESHIDI
 
-### Full Stack Developer | AI Enthusiast | Problem Solver | Tech Explorer | GenAI & AI Agents
+### Aspiring Software Engineer | Full-Stack Development | Generative AI | Problem Solver
 
 <br>
 
@@ -12,190 +13,269 @@
 
 <p align="center">
   <a href="https://dinesh-portfolio-flame.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-dinesh--portfolio-purple?style=for-the-badge&logo=react&logoColor=white&color=7c3aed" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-Explore-purple?style=for-the-badge&logo=react&logoColor=white&color=7c3aed" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/dinesh-deshidi-0075a32b0/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Dinesh%20Deshidi-blue?style=for-the-badge&logo=linkedin&logoColor=white&color=0077b5" alt="LinkedIn" />
   </a>
   <a href="mailto:deshididinesh@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-deshididinesh%40gmail.com-purple?style=for-the-badge&logo=gmail&logoColor=white&color=d14836" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-purple?style=for-the-badge&logo=gmail&logoColor=white&color=d14836" alt="Email" />
   </a>
   <a href="https://github.com/DINESH-DESHIDI" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-DINESH--DESHIDI-black?style=for-the-badge&logo=github&logoColor=white&color=181717" alt="GitHub" />
   </a>
 </p>
 
-<!-- <p align="center">
-  <img src="https://komarev.com/normal-badge/?username=DINESH-DESHIDI&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/DINESH-DESHIDI?label=Followers&style=flat-square&color=purple" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/DINESH-DESHIDI?style=flat-square&color=blueviolet" alt="Stars" />
-</p> -->
-
 ---
 
 ## 🌌 About Me
 
-I am a passionate Full Stack Developer and Information Technology student with hands-on experience in building scalable web applications, AI-powered solutions, and innovative software products. My expertise spans modern web technologies, backend development, databases, artificial intelligence, and software engineering principles.
+I'm an **Aspiring Software Engineer** with hands-on experience in frontend and full-stack development, building web applications and AI-powered software solutions. I enjoy working across the application stack, integrating backend services, developing interactive interfaces, and exploring practical applications of Generative AI and Large Language Models.
 
-My journey started with frontend development and gradually expanded into full-stack engineering, where I focus on building user-centric applications that solve real-world problems. I enjoy transforming ideas into impactful products, whether it's developing AI-powered platforms, intelligent assistants, management systems, or data-driven applications.
+**💻 Full-Stack Development:** Building web applications using React.js, JavaScript, TypeScript, Node.js, Express.js, Python, and FastAPI. Experienced in component-based development, responsive interfaces, RESTful API integration, backend services, and authentication workflows.
 
-**💻 Full Stack Development:** Experienced in building end-to-end applications using React.js, Node.js, Express.js, MongoDB, PostgreSQL, REST APIs, authentication systems, and responsive web design principles.
+**🧠 Generative AI & LLMs:** Working with Gemini API, Large Language Models, prompt engineering, structured outputs, function calling, tool calling, Retrieval-Augmented Generation (RAG), and AI-powered application integration.
 
-**🧠 Artificial Intelligence & Emerging Technologies:** Actively exploring Generative AI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), AI Agents, LangChain, LangGraph, vector databases, prompt engineering, and intelligent automation systems.
+**🤖 AI Agents & MCP:** Exploring AI agent workflows, tool integration, Model Context Protocol (MCP), external service connectivity, and LLM-driven application workflows.
 
-**🚀 Product Development & Innovation:** Passionate about converting innovative ideas into practical software solutions through scalable architecture, clean code practices, efficient system design, and user-focused development.
+**🗄️ Databases & Data Management:** Working with PostgreSQL, MySQL, MongoDB, Prisma ORM, and Weaviate, including relational data handling and vector database integration.
 
-**🤖 AI Assistant Development:** Building advanced AI assistant projects inspired by real-world intelligent systems, integrating voice interaction, multimodal capabilities, automation workflows, real-time information retrieval, and LLM-powered decision-making.
+**🚀 Product Engineering:** Interested in developing practical software products by combining frontend engineering, backend development, API integrations, AI capabilities, and maintainable application architecture.
 
-**📊 Problem Solving & Software Engineering:** Strong foundation in Data Structures & Algorithms (DSA), Object-Oriented Programming (OOP), Database Management Systems (DBMS), Operating Systems, Computer Networks, and software engineering best practices.
+**📊 Problem Solving:** Strong foundation in Data Structures and Algorithms, Object-Oriented Programming, DBMS, Operating Systems, and Computer Networks, with **300+ coding problems solved** across LeetCode and GeeksforGeeks.
 
-**🏗️ Backend & System Design:** Interested in designing scalable backend systems, database optimization, API development, authentication & authorization, indexing strategies, caching mechanisms, and cloud-ready architectures.
+**🏆 Leadership & Collaboration:** Former President of the Information Technology Department's Sports Club, coordinating departmental events, student participation, team activities, and faculty collaboration.
 
-**🏆 Leadership & Team Management:** Managed as Sports Club President, leading events, coordinating teams, managing activities, and fostering collaboration. Comfortable leading project teams, participating in hackathons, and working in agile environments to deliver impactful solutions.
+**🌟 Project Highlights:** DevDiscover, AI Smart Travel Companion, College Discovery Platform, Smart Canteen Management System, and other software development projects.
 
-**🌟 Notable Projects:** College Discovery Platform, Smart Canteen Management System, AI-Powered Applications, JARVIS-MT67 AI Assistant, EcoSmart Exchange Platform, Wi-Fi Intruder Detection System, and Cable Network Management Solutions.
+**📚 Continuous Learning:** Exploring modern software engineering practices, Generative AI, AI agent development, backend architecture, cloud technologies, and open-source development.
 
-**📚 Continuous Learning:** Dedicated to staying updated with modern technologies, software development trends, AI advancements, open-source contributions, and industry best practices.
-
-**🎯 Career Goal:** To grow as a Software Engineer specializing in Full Stack Development, Backend Engineering, and Artificial Intelligence while building scalable products that create meaningful impact for users and businesses.
+**🎯 Career Interests:** Software Engineering, Full-Stack Development, Backend Engineering, Product Development, and AI/ML Engineering.
 
 **🎯 Open To**
-Software Engineering Internships
-Full Stack Developer Roles
-Backend Development Opportunities
-AI/ML & Generative AI Projects
-Open Source Contributions
-Startup Collaborations & Hackathons
-Technical Communities and Developer Networks
-Product Development & Innovation Projects
+- Software Engineering Opportunities
+- Full-Stack & Backend Development Roles
+- AI/ML & Generative AI Opportunities
+- Open-Source Contributions
+- Product Engineering & Development
+- Technical Collaborations and Hackathons
 
 ---
 
 ## 🛠️ Tech Stack
 
 <div align="center">
-  <h3>💻 Languages</h3>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,py,java,bash" alt="Languages" />
-  </a>
-  
-  <br/><br/>
-  
-  <h3>🎨 Frontend</h3>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,redux,html,css,tailwind" alt="Frontend" />
-  </a>
 
-  <br/><br/>
+<h3>💻 Programming Languages</h3>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,java,c" alt="Programming Languages" />
+</a>
 
-  <h3>⚙️ Backend & Databases</h3>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql,prisma" alt="Backend & Databases" />
-  </a>
+<br/><br/>
 
-  <br/><br/>
+<h3>🎨 Frontend Development</h3>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=react,html,css,vite,redux,tailwind" alt="Frontend Technologies" />
+</a>
 
-  <h3>🛠️ Cloud, DevOps & Tooling</h3>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,aws,vercel,render" alt="Cloud, DevOps & Tooling" />
-  </a>
+<br/><br/>
+
+<h3>⚙️ Backend & API Development</h3>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" alt="Backend Technologies" />
+</a>
+
+<br/><br/>
+
+<h3>🗄️ Databases & Data Technologies</h3>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,prisma" alt="Databases" />
+</a>
+
+<br/><br/>
+
+<h3>🤖 AI, ML & Generative AI</h3>
+
+`Scikit-learn` `Pandas` `NumPy` `Gemini API` `LLM Integration`  
+`Prompt Engineering` `Function Calling` `Tool Calling`  
+`Retrieval-Augmented Generation (RAG)` `MCP` `LangChain`  
+`Sentence Transformers` `Weaviate` `Vector Databases`
+
+<br/><br/>
+
+<h3>🛠️ Cloud, DevOps & Developer Tools</h3>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,aws,vercel" alt="Tools and Technologies" />
+</a>
+
 </div>
 
 ---
 
-## 🧠 AI / ML Expertise
+## 🧠 AI / ML & Generative AI
 
-| Domain | Proficiency | Details |
-| :--- | :--- | :--- |
-| **Generative AI & LLMs** | Intermediate | Building AI-powered applications using Gemini and OpenAI APIs, prompt engineering, and conversational AI concepts. |
-| **Retrieval-Augmented Generation (RAG) & Vector Databases** | Beginner | Learning embeddings, vector search, document retrieval, chunking, and knowledge-based AI systems.|
-| **AI Agents** | Beginner | Understanding agent architectures, memory systems, tool calling, and autonomous workflow concepts. |
-| **LangChain & LangGraph** | Beginner | Exploring AI workflows, tool integration, chains, agents, and orchestration concepts. |
-| **Full-Stack AI Integration** | Intermediate | Integrating AI features into web applications using React.js, Node.js, Python, and REST APIs. |
+| Domain | Concepts & Technologies |
+| :--- | :--- |
+| **Machine Learning** | Scikit-learn, Supervised Learning, Regression, Classification, Data Preprocessing, Feature Engineering, Model Training & Evaluation |
+| **Data Processing** | Python, Pandas, NumPy, Data Cleaning, Data Transformation |
+| **Generative AI & LLMs** | Large Language Models, Gemini API, Prompt Engineering, Context Management, Structured Output Generation, LLM Integration |
+| **LLM Capabilities** | Function Calling, Tool Calling, API Integration, Response Handling |
+| **AI Agents & MCP** | AI Agent Workflows, Tool Integration, Model Context Protocol (MCP), External Service Connectivity |
+| **RAG & Vector Databases** | Retrieval-Augmented Generation, Embedding Models, Vector Databases, Document Retrieval, Semantic Retrieval |
+| **AI Frameworks** | LangChain, Sentence Transformers, Weaviate |
 
 ---
 
 ## 🚀 Featured Projects
 
 <details>
-<summary><b>🎓 College Discovery Platform</b></summary>
+<summary><b>🔍 DevDiscover — AI-Powered Developer Discovery Platform</b></summary>
+
+### DevDiscover
+
+An AI-powered discovery platform designed to help students explore real-world software engineering problems, discover open-source repositories, and identify meaningful contribution opportunities.
+
+**Live Application:** https://dev-discover.vercel.app/  
+**Repository:** https://github.com/DINESH-DESHIDI/DevDiscover
+
+#### 📊 Architecture & Specifications
+
+| Component | Details |
+| :--- | :--- |
+| **Stack** | Python, FastAPI, React.js, Gemini API, MCP, Weaviate, Sentence Transformers, Docker |
+| **Core Modules** | Real-world Software Problem Discovery and GitHub Repository & Contribution Issue Discovery |
+| **Data Integration** | MCP-based integrations with GitHub, Hacker News, and Stack Exchange |
+| **AI Pipeline** | Gemini API, Sentence Transformers, Retrieval-Augmented Generation (RAG) |
+| **Vector Database** | Weaviate |
+| **Backend** | FastAPI, REST APIs, Pydantic, AI Service Integration |
+
+#### 💡 Project Explanation
+
+Developed two core discovery workflows: one for exploring real-world software engineering problem statements and another for discovering GitHub repositories and contribution issues.
+
+Integrated external platforms through MCP-based workflows, incorporating data aggregation, normalization, and deduplication. Implemented AI-powered explanations using Gemini API and a RAG pipeline with Sentence Transformers and Weaviate to retrieve relevant problem statements and provide contextual information.
+
+</details>
+
+<br/>
+
+<details>
+<summary><b>✈️ AI Smart Travel Companion — Intelligent Travel Planning Platform</b></summary>
+
+### AI Smart Travel Companion
+
+An AI-powered travel planning application that generates personalized travel itineraries based on destination, duration, budget, and user preferences.
+
+#### 📊 Architecture & Specifications
+
+| Component | Details |
+| :--- | :--- |
+| **Stack** | Python, FastAPI, React.js, Gemini API |
+| **AI Integration** | Gemini 2.5 Flash, Prompt Engineering, LLM-Based Itinerary Generation |
+| **External APIs** | Google Maps Places API, Directions API, Geocoding API, OpenWeather API |
+| **Backend** | FastAPI, REST APIs, External API Integration |
+| **Frontend** | React.js, Interactive Travel Dashboard, Responsive UI |
+
+#### 💡 Project Explanation
+
+Developed an AI-powered travel planning workflow that processes user preferences and generates structured, day-wise itineraries. Integrated Google Maps services for location discovery and route information, along with OpenWeather for weather-related travel context.
+
+The application combines AI-generated recommendations with external travel services to provide destination information, itinerary planning, and budget-oriented travel assistance.
+
+</details>
+
+<br/>
+
+<details>
+<summary><b>🎓 College Discovery Platform — TS EAMCET College Explorer</b></summary>
 
 ### College Discovery Platform
-An interactive full-stack platform transforming raw TS EAMCET cutoff PDFs and government counseling data into real-time, actionable insights for engineering aspirants.
+
+A full-stack college discovery platform that helps engineering aspirants explore colleges, analyze branch-wise admission cutoffs, and make informed admission decisions using TS EAMCET data.
+
+**Live Application:** https://college-discovery-platform-theta-five.vercel.app/  
+**Repository:** https://github.com/DINESH-DESHIDI/college-discovery-platform
 
 #### 📊 Architecture & Specifications
-| Metric | Details |
+
+| Component | Details |
 | :--- | :--- |
-| **Stack** | React.js, Node.js, Express.js, PostgreSQL, Prisma ORM, Neon DB, JWT, Tailwind CSS |
-| **Scale** | Serves thousands of aspirants analyzing thousands of cutoff combinations and seat configurations. |
-| **Performance** | Optimized query design with Prisma ORM indexing, yielding sub-100ms response times for complex filter queries. |
-| **Security** | Secure authentication and session management via JSON Web Tokens (JWT) and HTTPS. |
-| **Impact** | Eliminated manual page-by-page PDF analysis, cutting college search and planning time by over 90%. |
-| **Repository** | [GitHub Repo](https://github.com/DINESH-DESHIDI/college-discovery-platform) |
+| **Stack** | React.js, Node.js, Express.js, PostgreSQL, Prisma ORM |
+| **Database** | Neon PostgreSQL |
+| **Authentication** | JSON Web Tokens (JWT) |
+| **Backend** | RESTful APIs, Request Validation, Middleware, Error Handling |
+| **AI Integration** | Gemini API |
+| **Core Features** | College Search, Filtering, Comparison, Rank-Based Admission Prediction |
 
 #### 💡 Project Explanation
-The TS EAMCET counseling process involves matching ranks across multiple branches, student categories, and college cutoffs. By structuring database tables for colleges, branches, and seats, this application lets users search, compare, and run "eligibility simulations" based on their category and rank.
+
+Developed a full-stack platform using TS EAMCET college and branch-level cutoff information, covering 163 colleges and approximately 20,000 cutoff records.
+
+Implemented college discovery, filtering, comparison, and rank-based admission prediction workflows. Integrated PostgreSQL with Prisma ORM for relational data management and JWT-based authentication for protected application functionality.
+
 </details>
 
 <br/>
 
 <details>
-<summary><b>🍔 Smart Canteen</b></summary>
+<summary><b>🍔 Smart Canteen — Campus Food Pre-Ordering Platform</b></summary>
 
 ### Smart Canteen
-A digital-first canteen management and pre-ordering ecosystem designed to minimize campus waiting times.
+
+A full-stack canteen management and food pre-ordering application designed to simplify campus food ordering and pickup workflows.
+
+**Repository:** https://github.com/DINESH-DESHIDI/SCanteen
 
 #### 📊 Architecture & Specifications
-| Metric | Details |
+
+| Component | Details |
 | :--- | :--- |
-| **Stack** | React.js, Node.js, Express.js, MongoDB, REST APIs, Authentication, Authorization, Responsive Web Design |
-| **Scale** | Handles peak campus food orders with live tracking and slot-based distribution. |
-| **Performance** | Sub-50ms API response latency using optimized MongoDB aggregation pipelines for dashboard metrics. |
-| **Security** | Role-based Access Control (RBAC) ensuring separated views for students, staff, and admin. |
-| **Impact** | Boosted canteen throughput by 40% and reduced campus waiting times via real-time pre-order demand projections. |
-| **Repository** | [GitHub Repo](https://github.com/DINESH-DESHIDI/SCanteen.git) |
+| **Stack** | React.js, Node.js, Express.js, MongoDB |
+| **Frontend** | React, Vite, Context API, Axios |
+| **Backend** | Express.js, REST APIs |
+| **Database** | MongoDB, Mongoose |
+| **Authentication** | JWT, bcrypt |
+| **Core Features** | Food Pre-Ordering, Pickup Slots, QR-Based Order Identification, Role-Based Workflows |
 
 #### 💡 Project Explanation
-Enables students to browse digital menus, make pre-orders, and pick up food with QR verification. Canteen operators receive real-time updates and metrics, aligning food preparation directly with real-time demand.
-</details>
 
-<br/>
+Developed a digital ordering workflow that allows students to browse menus, place food orders, select pickup slots, and track order status. Implemented separate student and staff workflows, JWT-based authentication, and QR-based order identification to support the ordering and pickup process.
 
-<details>
-<summary><b>🤖 Personal Jarvis (JARVIS-MT67)</b></summary>
-
-### JARVIS-MT67
-An advanced AI operating companion combining voice interaction, autonomous reasoning, desktop automation, software development, memory management, and computer vision.
-
-#### 📊 Architecture & Specifications
-| Metric | Details |
-| :--- | :--- |
-| **Stack** | Python, Google Gemini 2.5 Flash Live API, Groq Whisper, Tkinter, Playwright, PyAutoGUI, OpenCV, Pillow (PIL), Telegram Bot API, AsyncIO, JSON |
-| **Scale** | Runs locally with seamless desktop-level hooks, computer vision captures, and remote API bridges. |
-| **Performance** | Asynchronous execution model (AsyncIO) preventing blockages during complex UI automation and voice playback. |
-| **Security** | Safe OS-level controls with explicit execution boundaries and secure local credentials storage. |
-| **Impact** | Acts as a true desktop companion, executing automation scripts, managing files, and operating applications via voice commands. |
-| **Repository** | [GitHub Repo](https://github.com/DINESH-DESHIDI/Jarvis-MT67) |
-
-#### 💡 Project Explanation
-JARVIS-MT67 merges advanced multimodal AI models with local operating system hooks. It can capture screen content via OpenCV, translate voice inputs via Whisper, and use Playwright and PyAutoGUI to navigate and execute software actions on the user's behalf.
 </details>
 
 ---
 
 ## 💼 Experience
 
+### Full Stack Engineer Intern
+
+**Purple Business** | *Dec 2026 – Present*
+
+Working across frontend and backend development to build application features and integrate client-side interfaces with server-side services.
+
+- **Full-Stack Development:** Developing application features using React.js, JavaScript, Node.js, and Express.js, connecting responsive frontend interfaces with backend application services.
+- **Frontend Engineering:** Building reusable React components using React Hooks, JavaScript ES6+, Vite, and CSS Modules while translating Figma designs into responsive interfaces.
+- **Backend & API Development:** Developing and integrating RESTful APIs using Node.js and Express.js, implementing HTTP methods, asynchronous request handling, JSON data exchange, and server-side logic.
+- **API Integration & Middleware:** Working with Express middleware, CORS, request handling, and frontend-backend communication to support application functionality.
+- **Collaborative Development:** Contributing to feature implementation, debugging, integration, and source-code management using Git and GitHub.
+
+`React.js` `JavaScript` `Node.js` `Express.js` `REST APIs` `Vite` `CSS Modules` `React Hooks` `CORS` `Git` `GitHub`
+
+---
+
 ### Frontend Developer Intern
-**GrowthMate Infotech** | *Dec 2023 – Feb 2024*
 
-*Built and shipped clean, responsive user interface solutions for a localized cable network portal, enhancing client engagement and system stability.*
+**GrowthMate Infotech** | *Nov 2024 – Feb 2025*
 
-* 🌐 **Responsive UI Development:** Built and shipped responsive UI components using HTML5, CSS3, and JavaScript for a local cable network portal serving active subscribers.
-* ⚡ **API Integration:** Integrated RESTful APIs between frontend and backend services, optimizing data transfer and client-server synchronization.
-* 🛠️ **Optimization & Performance:** Improved page load performance through rendering optimizations, modular styling structures, and clean coding practices.
-* 👥 **Agile Collaboration:** Partnered in a cross-functional agile team using Git and GitHub for version control, sprint planning, and active code reviews.
+Contributed to frontend development for a Local Cable Network Web Portal, focusing on responsive interfaces, reusable components, and API integration.
 
-`HTML5` `CSS3` `JavaScript` `RESTful APIs` `Git` `GitHub` `Agile Methodology`
+- **Frontend Development:** Built responsive web interfaces using React.js, JavaScript, HTML5, and CSS3, implementing adaptive layouts and interactive UI components.
+- **Component-Based Architecture:** Developed reusable React components using React Hooks, state management, event handling, and conditional rendering.
+- **REST API Integration:** Integrated frontend workflows with backend services using asynchronous JavaScript and JSON response handling.
+- **UI Development & Debugging:** Implemented interactive elements, form handling, dynamic rendering, and frontend error-handling workflows.
+- **Team Collaboration:** Coordinated with senior developers on frontend-backend integration, troubleshooting, and collaborative development using Git and GitHub.
+
+`React.js` `JavaScript` `HTML5` `CSS3` `REST APIs` `React Hooks` `Git` `GitHub`
 
 ---
 
@@ -205,10 +285,10 @@ JARVIS-MT67 merges advanced multimodal AI models with local operating system hoo
 
 | Recognition | Details |
 | :--- | :--- |
-| **Academic Admissions Impact** | Successfully helped local students navigate college admissions with TS EAMCET cutoff analysis tool. |
-| **Autonomous AI Innovation** | Engineered JARVIS-MT67, combining multi-modal Live APIs, Desktop Automation, and custom UI. |
-| **Sports Club Leadership** | Managed as Sports Club President, leading sports events, coordinating teams, managing activities, and fostering student engagement and collaboration. |
-| **Consistent Problem Solver** | Solved 150+ coding challenges on LeetCode and GeeksforGeeks, refining algorithmic thinking. |
+| **Problem Solving** | Solved 300+ coding problems across LeetCode and GeeksforGeeks, strengthening algorithmic thinking and programming fundamentals. |
+| **AI & Product Development** | Developed DevDiscover, integrating MCP workflows, Gemini API, RAG, Sentence Transformers, and Weaviate. |
+| **Full-Stack Development** | Built full-stack applications integrating React.js, Python, FastAPI, Node.js, Express.js, and REST APIs. |
+| **Sports Club Leadership** | President of the Information Technology Department Sports Club (2024–2026), coordinating sports initiatives, events, and student engagement. |
 
 </div>
 
@@ -216,21 +296,29 @@ JARVIS-MT67 merges advanced multimodal AI models with local operating system hoo
 
 ## 📜 Certifications & Credentials
 
-### ☁️ AWS (Amazon Web Services)
- **AWS Educate – Getting Started with Compute**
-  *Gained foundational knowledge of cloud computing, virtual machines, and deployment concepts using AWS services.*
+### ☁️ AWS – Amazon Web Services
 
-### 🧠 Generative AI & Tools
- **Generative AI in Development**
-  *Accelerating full-stack development workflows using ChatGPT API integration and GitHub Copilot.*
-  
-### 🏢 Oracle (Learning Pathway)
-📌 **Oracle Database & SQL**
-*Gained hands-on knowledge of SQL, relational databases, database design, querying, and data management using Oracle technologies.*
+**AWS Educate – Getting Started with Compute**
 
-### 🌐 Cisco
- **Cisco Networking Academy – Introduction to Networks**
-  *Foundational knowledge of routing, switching, IP addressing, and network topologies.*
+*Foundational knowledge of cloud computing, compute services, virtual machines, and cloud infrastructure concepts.*
+
+### 🧠 Artificial Intelligence & Machine Learning
+
+**360DigiTMG – AI Certification through TASK**
+
+*Training and learning in Artificial Intelligence and related machine learning concepts.*
+
+### 💻 Web Development
+
+**TASK – HTML, CSS & JavaScript**
+
+*Technical training covering frontend development fundamentals and web technologies.*
+
+### 🌐 Java Development
+
+**JSpiders – Java Training**
+
+*Training in Java programming fundamentals and software development concepts.*
 
 ---
 
@@ -250,25 +338,31 @@ JARVIS-MT67 merges advanced multimodal AI models with local operating system hoo
 
 ---
 
-
-
 ## 🎯 Current Focus
 
 ```yaml
 learning:
-  - Advanced Multi-Agent Orchestration with LangGraph
-  - Enterprise Cloud Infrastructure Patterns (AWS)
-  - Vector Embeddings Fine-Tuning & Custom Rankers
+  - Generative AI and Large Language Model Applications
+  - AI Agent Workflows and Model Context Protocol
+  - Retrieval-Augmented Generation and Vector Databases
+  - Backend Engineering and Scalable API Development
+  - Cloud Computing and Docker
+
 building:
-  - Next-gen AI operating companions & system controllers
-  - Scalable student utility platforms & SaaS canteens
+  - AI-powered developer discovery applications
+  - Full-stack applications with integrated AI capabilities
+  - Practical software engineering projects
+
 exploring:
-  - Real-time LLM audio/video live streaming interfaces
-  - Distributed database scaling and high-availability setups
+  - Open-source software contributions
+  - LLM Function Calling and Tool Integration
+  - Modern Backend and Product Engineering Practices
+
 open_to:
-  - Backend Developer roles
-  - AI / ML Engineering opportunities
-  - Product Engineering roles
+  - Software Engineering Roles
+  - Full-Stack and Backend Development
+  - AI / ML and Generative AI Opportunities
+  - Open-Source Contributions
 ```
 
 ---
@@ -286,15 +380,14 @@ open_to:
     <img src="https://img.shields.io/badge/GitHub-DINESH--DESHIDI-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://dinesh-portfolio-flame.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-dinesh--portfolio-7C3AED?style=flat-square&logo=react&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=flat-square&logo=react&logoColor=white" alt="Portfolio" />
   </a>
 </p>
 
 ---
 
 <p align="center">
-  <i>"Simplicity is the ultimate sophistication. 
-    Building the future, one line of code at a time."</i>
+  <i>"Simplicity is the ultimate sophistication. Building the future, one line of code at a time."</i>
 </p>
 
 <p align="center">
